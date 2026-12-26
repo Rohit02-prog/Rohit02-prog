@@ -1,0 +1,394 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Rohit Mule - Data Analyst Live GitHub Banner">
+  <defs>
+    <!-- Base Obsidian-Navy Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090E17"/>
+      <stop offset="50%" stop-color="#0D1420"/>
+      <stop offset="100%" stop-color="#09101B"/>
+    </linearGradient>
+
+    <!-- Ambient Radial Glows -->
+    <radialGradient id="glowLeft" cx="12%" cy="55%" r="34%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090E17" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="88%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#09101B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0D1420" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Wave Fade Gradients (Left fades out toward center; Right fades in from center) -->
+    <linearGradient id="waveCyanL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveBlueL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#2563EB" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveRibbonL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="75%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveCyanR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="waveBlueR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#3B82F6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="waveRibbonR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Area Chart Fill -->
+    <linearGradient id="areaPeakFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.01"/>
+    </linearGradient>
+
+    <!-- Center Divider Gradient -->
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Tech Grid Pattern with + Crosshairs -->
+    <pattern id="techGrid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.07"/>
+      <line x1="-4" y1="0" x2="4" y2="0" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.24"/>
+      <line x1="0" y1="-4" x2="0" y2="4" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.24"/>
+      <line x1="76" y1="0" x2="84" y2="0" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.24"/>
+      <line x1="80" y1="-4" x2="80" y2="4" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.24"/>
+    </pattern>
+
+    <!-- Dotted Matrix Pattern for Corners -->
+    <pattern id="dotMatrix" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#38BDF8" fill-opacity="0.16"/>
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="waveGlow" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="nodeGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="textGlow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0.22
+                0 0 0 0 0.74
+                0 0 0 0 0.97
+                0 0 0 0.42 0" result="cyanBlur"/>
+      <feMerge>
+        <feMergeNode in="cyanBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Outer Rounded Clip -->
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1280" height="320" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Montserrat", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    }
+
+    @keyframes flowRight {
+      0% { stroke-dashoffset: 460; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes flowLeft {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 460; }
+    }
+    @keyframes pulseHalo {
+      0% { transform: scale(1); opacity: 0.78; }
+      75% { transform: scale(2.6); opacity: 0; }
+      100% { transform: scale(2.6); opacity: 0; }
+    }
+    @keyframes barBreathV {
+      0%, 100% { transform: scaleY(1); opacity: 0.38; }
+      50% { transform: scaleY(0.68); opacity: 0.62; }
+    }
+    @keyframes barBreathH {
+      0%, 100% { transform: scaleX(1); opacity: 0.38; }
+      50% { transform: scaleX(0.72); opacity: 0.62; }
+    }
+    @keyframes scanGlide {
+      0%, 100% { transform: translateX(-115px); opacity: 0.2; }
+      50% { transform: translateX(115px); opacity: 1; }
+    }
+    @keyframes softFloat {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.95; }
+    }
+
+    .pulse-stream-l {
+      stroke-dasharray: 56 404;
+      animation: flowRight 3.4s linear infinite;
+    }
+    .pulse-stream-l2 {
+      stroke-dasharray: 42 418;
+      animation: flowRight 4.3s linear infinite 1.2s;
+    }
+    .pulse-stream-r {
+      stroke-dasharray: 56 404;
+      animation: flowLeft 3.4s linear infinite;
+    }
+    .pulse-stream-r2 {
+      stroke-dasharray: 42 418;
+      animation: flowLeft 4.3s linear infinite 1.5s;
+    }
+
+    .halo {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseHalo 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .halo-delay1 { animation-delay: 0.9s; }
+    .halo-delay2 { animation-delay: 1.7s; }
+
+    .vbar {
+      transform-box: fill-box;
+      transform-origin: bottom center;
+      animation: barBreathV 3.6s ease-in-out infinite;
+    }
+    .hbar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: barBreathH 3.8s ease-in-out infinite;
+    }
+    .d1 { animation-delay: 0.2s; }
+    .d2 { animation-delay: 0.55s; }
+    .d3 { animation-delay: 0.9s; }
+    .d4 { animation-delay: 1.25s; }
+    .d5 { animation-delay: 1.6s; }
+    .d6 { animation-delay: 1.95s; }
+
+    .spark-glide {
+      animation: scanGlide 4.2s ease-in-out infinite;
+    }
+    .twinkle {
+      animation: softFloat 3.2s ease-in-out infinite;
+    }
+    .twinkle2 {
+      animation: softFloat 4.1s ease-in-out infinite 1.3s;
+    }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Layers -->
+    <rect x="0" y="0" width="1280" height="320" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1280" height="320" fill="url(#techGrid)"/>
+    <rect x="0" y="0" width="1280" height="320" fill="url(#glowLeft)"/>
+    <rect x="0" y="0" width="1280" height="320" fill="url(#glowRight)"/>
+    <rect x="0" y="0" width="1280" height="320" fill="url(#glowCenter)"/>
+
+    <!-- Dotted Matrix Corner Accents (matching banner.png) -->
+    <rect x="0" y="218" width="198" height="102" fill="url(#dotMatrix)" opacity="0.85"/>
+    <rect x="1082" y="0" width="198" height="118" fill="url(#dotMatrix)" opacity="0.85"/>
+
+    <!-- LEFT MINI BACKGROUND ANALYTICS -->
+    <!-- Area Peak Chart (Top Left) -->
+    <g opacity="0.85">
+      <path d="M 38 148 C 52 148, 56 108, 70 108 C 82 108, 86 126, 96 126 C 106 126, 110 78, 122 78 C 134 78, 138 122, 150 122 C 160 122, 166 104, 174 104 C 182 104, 188 134, 198 148 Z"
+            fill="url(#areaPeakFill)" stroke="#67E8F9" stroke-opacity="0.32" stroke-width="1.2"/>
+    </g>
+
+    <!-- Upper-Left Horizontal Bar Chart (Animated) -->
+    <g fill="#60A5FA">
+      <rect x="252" y="76" width="38" height="3.5" rx="1.5" class="hbar d1"/>
+      <rect x="252" y="84" width="54" height="3.5" rx="1.5" class="hbar d2"/>
+      <rect x="252" y="92" width="28" height="3.5" rx="1.5" class="hbar d3"/>
+      <rect x="252" y="100" width="46" height="3.5" rx="1.5" class="hbar d4"/>
+      <rect x="252" y="108" width="22" height="3.5" rx="1.5" class="hbar d5"/>
+      <line x1="248" y1="73" x2="248" y2="115" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+
+    <!-- Lower-Left Horizontal Bar Chart (Animated) -->
+    <g fill="#38BDF8">
+      <rect x="242" y="232" width="22" height="3.5" rx="1.5" class="hbar d2"/>
+      <rect x="242" y="240" width="38" height="3.5" rx="1.5" class="hbar d4"/>
+      <rect x="242" y="248" width="28" height="3.5" rx="1.5" class="hbar d1"/>
+      <rect x="242" y="256" width="18" height="3.5" rx="1.5" class="hbar d5"/>
+    </g>
+
+    <!-- Lower-Left Scatter Trendline -->
+    <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" fill="none">
+      <polyline points="116,258 142,240 166,246 196,214"/>
+      <circle cx="116" cy="258" r="2.2" fill="#38BDF8" fill-opacity="0.65"/>
+      <circle cx="142" cy="240" r="2.2" fill="#38BDF8" fill-opacity="0.65"/>
+      <circle cx="166" cy="246" r="2.2" fill="#38BDF8" fill-opacity="0.65"/>
+      <circle cx="196" cy="214" r="2.4" fill="#67E8F9" fill-opacity="0.8"/>
+    </g>
+
+    <!-- Tiny Constellation Upper-Left -->
+    <g stroke="#67E8F9" stroke-opacity="0.28" stroke-width="0.9">
+      <line x1="322" y1="118" x2="334" y2="104"/>
+      <line x1="334" y1="104" x2="348" y2="115"/>
+      <line x1="322" y1="118" x2="348" y2="115"/>
+      <circle cx="322" cy="118" r="2" fill="#67E8F9" class="twinkle"/>
+      <circle cx="334" cy="104" r="2" fill="#67E8F9" class="twinkle2"/>
+      <circle cx="348" cy="115" r="2" fill="#67E8F9" class="twinkle"/>
+    </g>
+
+    <!-- RIGHT MINI BACKGROUND ANALYTICS -->
+    <!-- Upper-Right Vertical Bar Chart (Animated) -->
+    <g fill="#38BDF8">
+      <rect x="1096" y="100" width="5" height="26" rx="1.5" class="vbar d1"/>
+      <rect x="1106" y="86" width="5" height="40" rx="1.5" class="vbar d2"/>
+      <rect x="1116" y="94" width="5" height="32" rx="1.5" class="vbar d3"/>
+      <rect x="1126" y="76" width="5" height="50" rx="1.5" class="vbar d4"/>
+      <rect x="1136" y="88" width="5" height="38" rx="1.5" class="vbar d5"/>
+      <rect x="1146" y="66" width="5" height="60" rx="1.5" class="vbar d6"/>
+    </g>
+
+    <!-- Lower-Right Vertical Bar Chart (Animated, Cleanly Replaces Old Watermark Corner) -->
+    <g fill="#60A5FA">
+      <rect x="1136" y="236" width="5.5" height="22" rx="1.5" class="vbar d2"/>
+      <rect x="1147" y="222" width="5.5" height="36" rx="1.5" class="vbar d4"/>
+      <rect x="1158" y="210" width="5.5" height="48" rx="1.5" class="vbar d1"/>
+      <rect x="1169" y="228" width="5.5" height="30" rx="1.5" class="vbar d5"/>
+      <rect x="1180" y="216" width="5.5" height="42" rx="1.5" class="vbar d3"/>
+      <rect x="1191" y="202" width="5.5" height="56" rx="1.5" class="vbar d6"/>
+      <rect x="1202" y="218" width="5.5" height="40" rx="1.5" class="vbar d2"/>
+    </g>
+
+    <!-- Lower-Right Scatter Trendline -->
+    <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" fill="none">
+      <polyline points="996,264 1032,232 1054,244 1084,218"/>
+      <circle cx="996" cy="264" r="2.2" fill="#38BDF8" fill-opacity="0.65"/>
+      <circle cx="1032" cy="232" r="2.2" fill="#38BDF8" fill-opacity="0.65"/>
+      <circle cx="1054" cy="244" r="2.2" fill="#38BDF8" fill-opacity="0.65"/>
+      <circle cx="1084" cy="218" r="2.4" fill="#67E8F9" fill-opacity="0.8"/>
+    </g>
+
+    <!-- LEFT FLOWING GLOWING DATA WAVES -->
+    <g>
+      <!-- Soft Translucent Wave Ribbon -->
+      <path d="M -10 164 C 55 232, 115 112, 198 134 C 266 152, 315 174, 392 160 L 392 166 C 312 192, 260 198, 192 178 C 110 154, 52 252, -10 196 Z"
+            fill="url(#waveRibbonL)"/>
+
+      <!-- Secondary Delicate Data Thread -->
+      <path d="M -10 144 C 70 150, 128 214, 212 178 C 282 148, 326 158, 392 160"
+            fill="none" stroke="url(#waveCyanL)" stroke-width="1.15" stroke-opacity="0.45"/>
+
+      <!-- Primary Electric Blue Wave -->
+      <path d="M -10 226 C 68 278, 134 114, 216 122 C 282 128, 312 196, 392 160"
+            fill="none" stroke="url(#waveBlueL)" stroke-width="2.6" stroke-linecap="round" filter="url(#waveGlow)"/>
+      <!-- Live Traveling Pulse on Blue Wave -->
+      <path d="M -10 226 C 68 278, 134 114, 216 122 C 282 128, 312 196, 392 160"
+            fill="none" stroke="#BAE6FD" stroke-width="2.2" stroke-linecap="round" class="pulse-stream-l2" opacity="0.85"/>
+
+      <!-- Primary Bright Cyan Wave -->
+      <path d="M -10 168 C 66 236, 116 126, 186 142 C 254 158, 292 214, 392 160"
+            fill="none" stroke="url(#waveCyanL)" stroke-width="2.9" stroke-linecap="round" filter="url(#waveGlow)"/>
+      <!-- Live Traveling Pulse on Cyan Wave -->
+      <path d="M -10 168 C 66 236, 116 126, 186 142 C 254 158, 292 214, 392 160"
+            fill="none" stroke="#ECFEFF" stroke-width="2.4" stroke-linecap="round" class="pulse-stream-l" opacity="0.95"/>
+
+      <!-- Glowing Interactive Nodes on Left Waves -->
+      <circle cx="216" cy="122" r="4" fill="#38BDF8" class="halo"/>
+      <circle cx="216" cy="122" r="3.4" fill="#E0F2FE" filter="url(#nodeGlow)"/>
+
+      <circle cx="268" cy="176" r="3.5" fill="#22D3EE" class="halo halo-delay1"/>
+      <circle cx="268" cy="176" r="2.8" fill="#67E8F9" filter="url(#nodeGlow)"/>
+
+      <circle cx="176" cy="112" r="2.4" fill="#22D3EE" class="twinkle"/>
+    </g>
+
+    <!-- RIGHT FLOWING GLOWING DATA WAVES -->
+    <g>
+      <!-- Soft Translucent Wave Ribbon -->
+      <path d="M 888 160 C 965 174, 1020 120, 1094 146 C 1168 172, 1218 96, 1290 132 L 1290 174 C 1214 146, 1164 218, 1090 192 C 1018 166, 962 184, 888 164 Z"
+            fill="url(#waveRibbonR)"/>
+
+      <!-- Secondary Delicate Data Thread -->
+      <path d="M 888 160 C 958 148, 1004 106, 1068 138 C 1134 170, 1196 154, 1290 184"
+            fill="none" stroke="url(#waveCyanR)" stroke-width="1.15" stroke-opacity="0.45"/>
+
+      <!-- Primary Electric Blue Wave -->
+      <path d="M 888 160 C 956 160, 992 120, 1044 148 C 1102 180, 1152 218, 1206 108 C 1236 62, 1266 68, 1290 88"
+            fill="none" stroke="url(#waveBlueR)" stroke-width="2.6" stroke-linecap="round" filter="url(#waveGlow)"/>
+      <!-- Live Traveling Pulse on Blue Wave -->
+      <path d="M 888 160 C 956 160, 992 120, 1044 148 C 1102 180, 1152 218, 1206 108 C 1236 62, 1266 68, 1290 88"
+            fill="none" stroke="#BAE6FD" stroke-width="2.2" stroke-linecap="round" class="pulse-stream-r2" opacity="0.85"/>
+
+      <!-- Primary Bright Cyan Wave -->
+      <path d="M 888 160 C 952 162, 996 198, 1066 206 C 1134 214, 1178 122, 1246 122 C 1266 122, 1278 128, 1290 134"
+            fill="none" stroke="url(#waveCyanR)" stroke-width="2.9" stroke-linecap="round" filter="url(#waveGlow)"/>
+      <!-- Live Traveling Pulse on Cyan Wave -->
+      <path d="M 888 160 C 952 162, 996 198, 1066 206 C 1134 214, 1178 122, 1246 122 C 1266 122, 1278 128, 1290 134"
+            fill="none" stroke="#ECFEFF" stroke-width="2.4" stroke-linecap="round" class="pulse-stream-r" opacity="0.95"/>
+
+      <!-- Glowing Interactive Nodes on Right Waves -->
+      <circle cx="1066" cy="206" r="4" fill="#38BDF8" class="halo halo-delay2"/>
+      <circle cx="1066" cy="206" r="3.4" fill="#E0F2FE" filter="url(#nodeGlow)"/>
+
+      <circle cx="1068" cy="126" r="3.6" fill="#22D3EE" class="halo"/>
+      <circle cx="1068" cy="126" r="3" fill="#67E8F9" filter="url(#nodeGlow)"/>
+
+      <circle cx="1114" cy="146" r="3" fill="#38BDF8" class="twinkle2"/>
+      <circle cx="978" cy="84" r="2.2" fill="#22D3EE" class="twinkle"/>
+    </g>
+
+    <!-- CENTER HERO TYPOGRAPHY (Faithful to banner.png + Recruiter Polish) -->
+    <g text-anchor="middle">
+      <!-- Subtle Live Status Pill Above Name -->
+      <rect x="498" y="46" width="284" height="26" rx="13" fill="#06281E" fill-opacity="0.72" stroke="#22C55E" stroke-opacity="0.42" stroke-width="1"/>
+      <circle cx="517" cy="59" r="3.8" fill="#22C55E" class="halo"/>
+      <circle cx="517" cy="59" r="3.4" fill="#4ADE80"/>
+      <text x="649" y="63" class="sans" font-size="10.5" font-weight="700" letter-spacing="1.25" fill="#86EFAC">OPEN TO WORK · DATA &amp; BI ANALYST</text>
+
+      <!-- Main Name (Matches banner.png) -->
+      <text x="640" y="168" class="sans" font-size="72" font-weight="800" letter-spacing="3.5" fill="#FFFFFF" filter="url(#textGlow)">ROHIT MULE</text>
+
+      <!-- Core Stack Subtitle (Matches banner.png) -->
+      <text x="640" y="206" class="sans" font-size="18.5" font-weight="600" letter-spacing="1.8" fill="#22D3EE">DATA ANALYST  <tspan fill="#475569">|</tspan>  SQL • PYTHON • POWER BI • TABLEAU</text>
+
+      <!-- Animated Scanning Accent Line -->
+      <rect x="470" y="229" width="340" height="1.5" rx="1" fill="url(#accentLine)" opacity="0.7"/>
+      <circle cx="640" cy="229.75" r="2.8" fill="#E0F2FE" filter="url(#nodeGlow)" class="spark-glide"/>
+
+      <!-- Subtle Recruiter Context Line -->
+      <text x="640" y="264" class="mono" font-size="11.5" letter-spacing="0.8" fill="#94A3B8">B.TECH CSE '25  •  DAX &amp; STAR SCHEMA  •  KPI DASHBOARDS  •  EDA</text>
+    </g>
+
+    <!-- Outer Crisp Subtle Frame -->
+    <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>
