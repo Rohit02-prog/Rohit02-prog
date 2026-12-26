@@ -7,7 +7,7 @@
 <div align="center">
 
 <!-- CUSTOM BANNER IMAGE (Upload generated banner as banner.png in your Rohit02-prog repo) -->
-<img src="./banner.png" alt="Rohit Mule — Data Analyst Banner" width="100%" />
+<img src="./rohit_live_banner.svg" alt="Rohit Mule — Data Analyst Banner" width="100%" />
 
 <!-- OPTIONAL ZERO-UPLOAD BANNER: Uncomment below if you prefer not to upload banner.png
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F2942,100:0EA5E9&height=210&section=header&text=ROHIT%20MULE&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20SQL%20%E2%80%A2%20PYTHON%20%E2%80%A2%20POWER%20BI%20%E2%80%A2%20TABLEAU&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Rohit Mule Header" />
