@@ -42,13 +42,17 @@
 
 ## ▸ 𝙰𝙱𝙾𝚄𝚃 𝙼𝙴
 
-Analytical **B.Tech (Computer Science & Engineering)** graduate (2025) specializing in turning raw, multi-thousand-row datasets into clear, decision-ready business insights. I focus on **star-schema data modeling**, **executive KPI dashboarding**, and **exploratory data analysis** using **SQL, Python, Power BI, Tableau, and Advanced Excel**.
+Hi! I'm **Rohit Mule**, a B.Tech CSE graduate and Data Analyst passionate about turning raw datasets into decision-ready business insights.
+Analytical **B.Tech (Computer Science & Engineering)** graduate (2025) specializing in turning raw, multi-thousand-row datasets into clear, decision-ready business insights.
 
-* **Core Focus:** Retail performance analytics, profitability & margin tracking, demographic segmentation, and automated KPI reporting.
+My toolkit includes **SQL, Python (Pandas, NumPy, Seaborn), Power BI (DAX), Tableau, and Advanced Excel**.
 
-* **What I Bring:** Clean data pipelines, time-intelligence DAX (`YTD`, `YoY %`, `CY vs. PY`), interactive root-cause drill-downs, and stakeholder-ready storytelling.
+- 🗂️ **Data modeling & cleaning** — Building star schemas and structured pipelines from raw, multi-thousand-row datasets.
+- 🔎 **Exploratory analysis** — Uncovering retail trends, correlations, and customer segments through deep-dive EDA.
+- 📈 **Executive KPI dashboards** — Designing interactive Power BI and Tableau reports with time-intelligence DAX (`YTD`, `YoY %`) and root-cause drill-downs.
+- 🎯 **Business & margin insights** — Translating profitability and performance metrics into clear stories for stakeholders.
 
-* **Currently Seeking:** Entry-level **Data Analyst / BI Analyst** opportunities where data drives measurable business impact.
+**My mission:** Build reliable analytics that make business performance easy to track and act on. Currently open to **Data Analyst / BI Analyst** opportunities.
 
 ## ▸ 𝙵𝙴𝙰𝚃𝚄𝚁𝙴𝙳 𝙰𝙽𝙰𝙻𝚈𝚃𝙸𝙲𝚂 𝙿𝚁𝙾𝙹𝙴𝙲𝚃𝚂
 
