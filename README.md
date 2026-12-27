@@ -200,27 +200,19 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 
 <br />
 
-## ◈ GitHub Telemetry
+## ◈ GitHub Analytics Dashboard
 
 <div align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Rohit02-prog&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B0F15&title_color=2DD4BF&icon_color=60A5FA&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Rohit Mule GitHub Stats" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rohit02-prog&layout=compact&bg_color=0B0F15&title_color=2DD4BF&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Top Languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohit02-prog&theme=github_dark" alt="Rohit Mule Contribution Area Chart" />
+</div>
+
+<div align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rohit02-prog&theme=github_dark" alt="Repos per Language Donut" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rohit02-prog&theme=github_dark&utcOffset=5.5" alt="Productive Time Chart" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rohit02-prog&background=0B0F15&border=1E293B&border_radius=10&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rohit02-prog&bg_color=0B0F15&color=94A3B8&line=2DD4BF&point=60A5FA&area=true&area_color=2DD4BF&hide_border=false&border_color=1E293B&radius=10" alt="Contribution Activity Graph" />
-</div>
-
-<br />
-
-<div align="center">
-  <sub>Open to Data Analyst and BI Analyst opportunities — feel free to reach out on <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE">LinkedIn</a> or via <a href="mailto:YOUR_EMAIL@example.com">Email</a>.</sub>
+  <sub>Open to Data Analyst &amp; BI Analyst opportunities · Connect on <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE">LinkedIn</a> or via <a href="mailto:YOUR_EMAIL@example.com">Email</a>.</sub>
 </div>
