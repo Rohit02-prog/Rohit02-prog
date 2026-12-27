@@ -106,58 +106,41 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <img src="https://img.shields.io/badge/%E2%98%85-01_%C2%B7_FLAGSHIP_CASE_STUDY-0D1219?style=flat-square&labelColor=2DD4BF" alt="Flagship Case Study" />
-      <br /><br />
-      <b>[Project 1 Title — e.g., Revenue &amp; Churn Executive Dashboard]</b><br /><br />
-      <b>▸ Problem:</b> [What core business question or revenue/churn gap did you solve?]<br />
-      <b>▸ Approach:</b> [How did you build the SQL data model, star schema, and DAX KPIs?]<br />
-      <b>▸ Impact:</b> [Add real quantifiable outcome, insight uncovered, or decision enabled]<br /><br />
-      <kbd>Power BI</kbd> &nbsp; <kbd>SQL</kbd> &nbsp; <kbd>DAX</kbd> &nbsp; <kbd>Data Modeling</kbd><br /><br />
+    <td>
+      <b>01 · [Project 1 Title — e.g., Revenue &amp; Churn Executive Dashboard]</b><br /><br />
+      <b>▸ Problem:</b> [What business question or bottleneck did you investigate?]<br />
+      <b>▸ Approach:</b> [How did you model the data, write SQL/Python, or build DAX KPIs?]<br />
+      <b>▸ Impact:</b> [Add real quantifiable outcome, decision enabled, or key insight]<br /><br />
+      <kbd>Power BI</kbd> &nbsp; <kbd>SQL</kbd> &nbsp; <kbd>DAX</kbd><br /><br />
       <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_1">
         <img src="https://img.shields.io/badge/VIEW_REPO-0D1219?style=flat-square&logo=github&logoColor=2DD4BF" alt="View Repo" />
       </a>
       <a href="https://YOUR_DASHBOARD_LINK_1">
         <img src="https://img.shields.io/badge/LIVE_DASHBOARD-0D1219?style=flat-square&logo=googlechrome&logoColor=60A5FA" alt="Live Dashboard" />
       </a>
-      <br /><br />
-      <details>
-        <summary><sub><b>▸ Preview Dashboard &amp; Key Architecture</b></sub></summary>
-        <br />
-        <sub>• <b>Data Pipeline:</b> [e.g., Raw CSV/SQL tables → Cleaned views → Star schema in Power BI]</sub><br />
-        <sub>• <b>Key KPIs Tracked:</b> [e.g., Churn Rate, Net Revenue Retention, Regional Margin]</sub><br />
-        <!-- Optional: Uncomment below and add a dashboard screenshot to really impress interviewers -->
-        <!-- <br /><img src="./assets/project1_dashboard.png" width="100%" alt="Dashboard Preview" /> -->
-      </details>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/%E2%97%88-02_%C2%B7_PYTHON_%26_SQL_EDA-0D1219?style=flat-square&labelColor=60A5FA" alt="Case Study 02" />
-      <br /><br />
-      <b>[Project 2 Title — e.g., Customer Segmentation &amp; Cohort Analysis]</b><br /><br />
-      <b>▸ Problem:</b> [What customer retention or segmentation question did you analyze?]<br />
-      <b>▸ Impact:</b> [Add real quantifiable outcome or high-LTV segment insight]<br /><br />
+    <td>
+      <b>02 · [Project 2 Title — e.g., Customer Segmentation &amp; Cohort Analysis]</b><br /><br />
+      <b>▸ Problem:</b> [What retention, revenue, or customer behavior gap did you analyze?]<br />
+      <b>▸ Approach:</b> [How did you clean raw logs in Python/SQL and run RFM or cohort analysis?]<br />
+      <b>▸ Impact:</b> [Add real quantifiable outcome, segment insight, or recommendation]<br /><br />
       <kbd>Python</kbd> &nbsp; <kbd>Pandas</kbd> &nbsp; <kbd>SQL</kbd><br /><br />
       <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_2">
         <img src="https://img.shields.io/badge/VIEW_REPO-0D1219?style=flat-square&logo=github&logoColor=2DD4BF" alt="View Repo" />
       </a>
       <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_2">
-        <img src="https://img.shields.io/badge/NOTEBOOK-0D1219?style=flat-square&logo=jupyter&logoColor=60A5FA" alt="View Notebook" />
+        <img src="https://img.shields.io/badge/VIEW_NOTEBOOK-0D1219?style=flat-square&logo=jupyter&logoColor=60A5FA" alt="View Notebook" />
       </a>
-      <br /><br />
-      <details>
-        <summary><sub><b>▸ Technical Approach</b></sub></summary>
-        <br />
-        <sub>[Brief breakdown of data cleaning, RFM/cohort logic, and statistical checks used.]</sub>
-      </details>
     </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/%E2%9C%A6-03_%C2%B7_BI_%26_AUTOMATION-0D1219?style=flat-square&labelColor=2DD4BF" alt="Case Study 03" />
-      <br /><br />
-      <b>[Project 3 Title — e.g., Operations &amp; Supply Chain Tracker]</b><br /><br />
-      <b>▸ Problem:</b> [What manual reporting bottleneck or KPI gap did you solve?]<br />
-      <b>▸ Impact:</b> [Add real quantifiable outcome, time saved, or operational gain]<br /><br />
+  </tr>
+  <tr>
+    <td>
+      <b>03 · [Project 3 Title — e.g., Operations &amp; Supply Chain Tracker]</b><br /><br />
+      <b>▸ Problem:</b> [What manual reporting bottleneck or operational KPI gap did you solve?]<br />
+      <b>▸ Approach:</b> [How did you automate the workflow in Tableau, Excel, and SQL?]<br />
+      <b>▸ Impact:</b> [Add real quantifiable outcome, time saved, or operational improvement]<br /><br />
       <kbd>Tableau</kbd> &nbsp; <kbd>Excel</kbd> &nbsp; <kbd>SQL</kbd><br /><br />
       <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_3">
         <img src="https://img.shields.io/badge/VIEW_REPO-0D1219?style=flat-square&logo=github&logoColor=2DD4BF" alt="View Repo" />
@@ -165,12 +148,6 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
       <a href="https://YOUR_DASHBOARD_LINK_3">
         <img src="https://img.shields.io/badge/LIVE_VIEW-0D1219?style=flat-square&logo=googlechrome&logoColor=60A5FA" alt="Live View" />
       </a>
-      <br /><br />
-      <details>
-        <summary><sub><b>▸ Technical Approach</b></sub></summary>
-        <br />
-        <sub>[Brief breakdown of automated workbook logic, calculated fields, or interactive filters.]</sub>
-      </details>
     </td>
   </tr>
 </table>
