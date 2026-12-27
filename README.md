@@ -154,14 +154,28 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 
 <br />
 
-## Analytical Workflow
+## ◈ Business Fluency & Data Science Track
 
-| Stage | How I Deliver | 
-| ----- | ----- | 
-| **1. Frame** | Align on the core business decision, stakeholder KPIs, and success criteria before writing a single query. | 
-| **2. Clean & Model** | Audit data quality, handle edge cases, and build reproducible SQL / Python transformations with clean schema design. | 
-| **3. Visualize** | Design uncluttered Power BI, Tableau, and Excel dashboards built for fast executive scanning rather than vanity charts. | 
-| **4. Recommend** | Translate trends and anomalies into clear, prioritized next steps backed by numbers. | 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/%E2%97%88-BUSINESS_KPIs_I_ANALYZE-0D1219?style=flat-square&labelColor=2DD4BF" alt="Business KPIs" />
+      <br /><br />
+      <b>▸ Sales &amp; Revenue:</b> Growth trends, margin &amp; regional drivers<br />
+      <b>▸ Customer &amp; Retention:</b> Churn patterns, RFM &amp; cohort behavior<br />
+      <b>▸ Operations &amp; Funnel:</b> Conversion drop-offs, SLA &amp; efficiency<br /><br />
+      <kbd>Revenue Growth</kbd> &nbsp; <kbd>Churn Rate</kbd> &nbsp; <kbd>CLV</kbd> &nbsp; <kbd>Conversion</kbd> &nbsp; <kbd>Cohorts</kbd>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/%E2%9C%A6-CURRENTLY_ADVANCING_%C2%B7_DATA_SCIENCE-0D1219?style=flat-square&labelColor=60A5FA" alt="Data Science Track" />
+      <br /><br />
+      <b>▸ Statistics &amp; Probability:</b> Hypothesis testing &amp; distributions<br />
+      <b>▸ Applied Python:</b> Data wrangling, EDA &amp; visualization<br />
+      <b>▸ ML Foundations:</b> Regression, classification &amp; clustering<br /><br />
+      <kbd>Statistics</kbd> &nbsp; <kbd>Scikit-learn</kbd> &nbsp; <kbd>Predictive Modeling</kbd> &nbsp; <kbd>Feature Engineering</kbd>
+    </td>
+  </tr>
+</table>
 
 <br />
 
