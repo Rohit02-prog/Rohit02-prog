@@ -5,21 +5,21 @@
 <br />
 
 <div align="center">
-<a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="\_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0D1219?style=for-the-badge&logo=linkedin&logoColor=2DD4BF&labelColor=0D1219" alt="LinkedIn" />
-</a>
-<a href="https://YOUR_PORTFOLIO_URL" target="\_blank">
-<img src="https://img.shields.io/badge/Portfolio-0D1219?style=for-the-badge&logo=googlechrome&logoColor=60A5FA&labelColor=0D1219" alt="Portfolio" />
-</a>
-<a href="https://YOUR_RESUME_LINK" target="\_blank">
-<img src="https://img.shields.io/badge/Resume-0D1219?style=for-the-badge&logo=readthedocs&logoColor=2DD4BF&labelColor=0D1219" alt="Resume" />
-</a>
-<a href="https://public.tableau.com/app/profile/YOUR_TABLEAU_HANDLE" target="\_blank">
-<img src="https://img.shields.io/badge/Tableau_Public-0D1219?style=for-the-badge&logo=tableau&logoColor=60A5FA&labelColor=0D1219" alt="Tableau Public" />
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-<img src="https://img.shields.io/badge/Email_Me-0D1219?style=for-the-badge&logo=gmail&logoColor=2DD4BF&labelColor=0D1219" alt="Email" />
-</a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1219?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJERDRCRiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=0D1219" alt="LinkedIn" />
+  </a>
+  <a href="https://YOUR_PORTFOLIO_URL" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0D1219?style=for-the-badge&logo=googlechrome&logoColor=60A5FA&labelColor=0D1219" alt="Portfolio" />
+  </a>
+  <a href="https://YOUR_RESUME_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/Resume-0D1219?style=for-the-badge&logo=readthedocs&logoColor=2DD4BF&labelColor=0D1219" alt="Resume" />
+  </a>
+  <a href="https://public.tableau.com/app/profile/YOUR_TABLEAU_HANDLE" target="_blank">
+    <img src="https://img.shields.io/badge/Tableau_Public-0D1219?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYwQTVGQSI%2BPHBhdGggZD0iTTExLjY1IDFoLjd2Mi40NWgyLjQ1di43aC0yLjQ1VjYuNmgtLjdWNC4xNUg5LjJ2LS43aDIuNDVWMXptLTYuMSA0LjFoLjh2Mi4yNUg4LjZ2LjhINi4zNVYxMC40aC0uOFY4LjE1SDMuM3YtLjhoMi4yNVY1LjF6bTEyLjEgMGguOHYyLjI1aDIuMjV2LjhoLTIuMjVWMTAuNGgtLjhWOC4xNUgxNS40di0uOGgyLjI1VjUuMXpNMTEuNSA4LjVoMXYzaDN2MWgtM3YzaC0xdi0zaC0zdi0xaDN2LTN6bS04LjggMi44aC42djEuNGgxLjR2LjZIMy4zdjEuNGgtLjZ2LTEuNEgxLjN2LS42aDEuNHYtMS40em0xOCAwaC42djEuNGgxLjR2LjZoLTEuNHYxLjRoLS42di0xLjRoLTEuNHYtLjZoMS40di0xLjR6bS0xNS4xNSAyLjNoLjh2Mi4yNUg4LjZ2LjhINi4zNXYyLjI1aC0uOHYtMi4yNUgzLjN2LS44aDIuMjVWMTMuNnptMTIuMSAwaC44djIuMjVoMi4yNXYuOGgtMi4yNXYyLjI1aC0uOHYtMi4yNUgxNS40di0uOGgyLjI1VjEzLjZ6bS02IDMuOGguN3YyLjQ1aDIuNDV2LjdoLTIuNDVWMjNoLS43di0yLjQ1SDkuMnYtLjdoMi40NVYxNy40eiIvPjwvc3ZnPg%3D%3D&labelColor=0D1219" alt="Tableau Public" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email_Me-0D1219?style=for-the-badge&logo=gmail&logoColor=2DD4BF&labelColor=0D1219" alt="Email" />
+  </a>
 </div>
 
 <br />
