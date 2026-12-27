@@ -55,13 +55,50 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 `▸` **Target Roles** — Data Analyst · Business Intelligence (BI) Analyst · Product / Reporting Analyst  
 `⟡` **Currently Building** — `[Brief 1-line description of your current analytics project or certification]`
 
-## Technical Toolkit
+## 🛠️ Technical Toolkit
 
-**Data Querying & Modeling**
-
-**BI & Data Visualization**
-
-**Analytics, Scripting & Workflow**
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4 align="center">🗄️ Data Querying &amp; Modeling</h4>
+      <div align="center">
+        <img src="https://img.shields.io/badge/PostgreSQL-0D1219?style=for-the-badge&logo=postgresql&logoColor=2DD4BF" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/MySQL-0D1219?style=for-the-badge&logo=mysql&logoColor=60A5FA" alt="MySQL" />
+        <img src="https://img.shields.io/badge/SQL_Server-0D1219?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJERDRCRiI%2BPHBhdGggZD0iTTEyIDJDNy4wMyAyIDMgMy43OSAzIDZ2MTJjMCAyLjIxIDQuMDMgNCA5IDRzOS0xLjc5IDktNFY2YzAtMi4yMS00LjAzLTQtOS00em0wIDJjNC4xNCAwIDcgMS4yNCA3IDJzLTIuODYgMi03IDItNy0xLjI0LTctMiAyLjg2LTIgNy0yem0wIDE2Yy00LjE0IDAtNy0xLjI0LTctMnYtMi40YzEuODIgMS4wMiA0LjMxIDEuNiA3IDEuNnM1LjE4LS41OCA3LTEuNlYxOGMwIC43Ni0yLjg2IDItNyAyem0wLTVjLTQuMTQgMC03LTEuMjQtNy0ydi0yLjRjMS44MiAxLjAyIDQuMzEgMS42IDcgMS42czUuMTgtLjU4IDctMS42VjEzYzAgLjc2LTIuODYgMi03IDJ6Ii8%2BPC9zdmc%2B&labelColor=0D1219" alt="SQL Server" />
+      </div>
+      <br />
+      <p align="center">
+        <sub>▸ CTEs · Window Functions · Joins<br />▸ Star Schema · Data Cleaning · Views</sub>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4 align="center">📊 BI &amp; Data Visualization</h4>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Power_BI-0D1219?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJERDRCRiI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0LjUiIGhlaWdodD0iOCIgcng9IjEuMiIvPjxyZWN0IHg9IjkuNzUiIHk9IjgiIHdpZHRoPSI0LjUiIGhlaWdodD0iMTMiIHJ4PSIxLjIiLz48cmVjdCB4PSIxNi41IiB5PSIzIiB3aWR0aD0iNC41IiBoZWlnaHQ9IjE4IiByeD0iMS4yIi8%2BPC9zdmc%2B&labelColor=0D1219" alt="Power BI" />
+        <img src="https://img.shields.io/badge/Tableau-0D1219?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYwQTVGQSI%2BPHBhdGggZD0iTTExLjY1IDFoLjd2Mi40NWgyLjQ1di43aC0yLjQ1VjYuNmgtLjdWNC4xNUg5LjJ2LS43aDIuNDVWMXptLTYuMSA0LjFoLjh2Mi4yNUg4LjZ2LjhINi4zNVYxMC40aC0uOFY4LjE1SDMuM3YtLjhoMi4yNVY1LjF6bTEyLjEgMGguOHYyLjI1aDIuMjV2LjhoLTIuMjVWMTAuNGgtLjhWOC4xNUgxNS40di0uOGgyLjI1VjUuMXpNMTEuNSA4LjVoMXYzaDN2MWgtM3YzaC0xdi0zaC0zdi0xaDN2LTN6bS04LjggMi44aC42djEuNGgxLjR2LjZIMy4zdjEuNGgtLjZ2LTEuNEgxLjN2LS42aDEuNHYtMS40em0xOCAwaC42djEuNGgxLjR2LjZoLTEuNHYxLjRoLS42di0xLjRoLTEuNHYtLjZoMS40di0xLjR6bS0xNS4xNSAyLjNoLjh2Mi4yNUg4LjZ2LjhINi4zNXYyLjI1aC0uOHYtMi4yNUgzLjN2LS44aDIuMjVWMTMuNnptMTIuMSAwaC44djIuMjVoMi4yNXYuOGgtMi4yNXYyLjI1aC0uOHYtMi4yNUgxNS40di0uOGgyLjI1VjEzLjZ6bS02IDMuOGguN3YyLjQ1aDIuNDV2LjdoLTIuNDVWMjNoLS43di0yLjQ1SDkuMnYtLjdoMi40NVYxNy40eiIvPjwvc3ZnPg%3D%3D&labelColor=0D1219" alt="Tableau" />
+        <img src="https://img.shields.io/badge/Excel-0D1219?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJERDRCRiI%2BPHBhdGggZD0iTTQgM2gxNmExIDEgMCAwIDEgMSAxdjE2YTEgMSAwIDAgMS0xIDFINGExIDEgMCAwIDEtMS0xVjRhMSAxIDAgMCAxIDEtMXptMiA0djEwaDEyVjdINnptMi41IDJoMi4xbDEuNCAyLjNMMTMuNCA5aDIuMWwtMi40IDMuNUwxNS42IDE2aC0yLjFsLTEuNS0yLjRMMTAuNSAxNkg4LjRsMi41LTMuNUw4LjUgOXoiLz48L3N2Zz4%3D&labelColor=0D1219" alt="Excel" />
+      </div>
+      <br />
+      <p align="center">
+        <sub>▸ DAX · Power Query · Executive KPIs<br />▸ Pivot Tables · XLOOKUP · Storytelling</sub>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4 align="center">🐍 Analytics &amp; Workflow</h4>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Python-0D1219?style=for-the-badge&logo=python&logoColor=60A5FA" alt="Python" />
+        <img src="https://img.shields.io/badge/Pandas-0D1219?style=for-the-badge&logo=pandas&logoColor=2DD4BF" alt="Pandas" />
+        <img src="https://img.shields.io/badge/NumPy-0D1219?style=for-the-badge&logo=numpy&logoColor=60A5FA" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Jupyter-0D1219?style=for-the-badge&logo=jupyter&logoColor=2DD4BF" alt="Jupyter" />
+        <img src="https://img.shields.io/badge/Git-0D1219?style=for-the-badge&logo=git&logoColor=60A5FA" alt="Git" />
+      </div>
+      <br />
+      <p align="center">
+        <sub>▸ EDA · Cohort &amp; Trend Analysis<br />▸ Scripted ETL · Version Control</sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
