@@ -200,19 +200,42 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 
 <br />
 
-## ◈ GitHub Analytics Dashboard
+## ◈ GitHub Telemetry
 
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohit02-prog&theme=github_dark" alt="Rohit Mule Contribution Area Chart" />
-</div>
-
-<div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rohit02-prog&theme=github_dark" alt="Repos per Language Donut" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rohit02-prog&theme=github_dark&utcOffset=5.5" alt="Productive Time Chart" />
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <sub><b>◈ OVERALL METRICS</b></sub><br /><br />
+      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=Rohit02-prog&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B0F15&title_color=2DD4BF&icon_color=60A5FA&text_color=94A3B8&hide_border=true" alt="Rohit Mule GitHub Stats" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <sub><b>⟡ TOP LANGUAGES</b></sub><br /><br />
+      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rohit02-prog&layout=compact&langs_count=6&bg_color=0B0F15&title_color=2DD4BF&text_color=94A3B8&hide_border=true" alt="Top Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <sub><b>✦ CONSISTENCY &amp; STREAK</b></sub><br /><br />
+      <img src="https://streak-stats.demolab.com?user=Rohit02-prog&background=0B0F15&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <sub><b>▸ LIVE CONTRIBUTION STREAM</b></sub><br /><br />
+      <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rohit02-prog&custom_title=Contribution%20Telemetry&bg_color=0B0F15&color=94A3B8&line=2DD4BF&point=60A5FA&area=true&area_color=2DD4BF&hide_border=true" alt="Contribution Activity Graph" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
 <div align="center">
-  <sub>Open to Data Analyst &amp; BI Analyst opportunities · Connect on <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE">LinkedIn</a> or via <a href="mailto:YOUR_EMAIL@example.com">Email</a>.</sub>
+  <img src="https://img.shields.io/badge/%E2%97%8F-OPEN_TO_DATA_%26_BI_ANALYST_ROLES-0D1219?style=flat-square&labelColor=2DD4BF" alt="Open to Work" />
+  <br /><br />
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D1219?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJERDRCRiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=0D1219" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Send_an_Email-0D1219?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=0D1219" alt="Email" />
+  </a>
 </div>
