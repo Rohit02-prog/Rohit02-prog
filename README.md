@@ -102,15 +102,55 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 
 <br />
 
-## Featured Analytics Case Studies
+## ◈ Featured Analytics Case Studies
 
-> Replace the placeholders below with your top 3 pinned repositories. Hiring managers scan for **business problem**, **technical execution**, and **quantifiable outcome**.
-
-| Project | Business Problem & Approach | Tech Stack | Links | 
-| ----- | ----- | ----- | ----- | 
-| **\[Project 1 Title — e.g., Revenue & Churn Executive Dashboard\]** | `[What business question did you solve? e.g., Modeled star-schema tables and built DAX KPIs to isolate regional churn drivers and margin leakage.]` **Impact:** `[Add real outcome or insight]` | `Power BI` `SQL` `DAX` | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FYOUR_GITHUB_USERNAME%2FPROJECT_1) · [Dashboard](https://www.google.com/search?q=https%3A%2F%2FYOUR_DASHBOARD_LINK_1) | 
-| **\[Project 2 Title — e.g., Customer Segmentation & Cohort Analysis\]** | `[What did you clean, query, or test? e.g., Cleaned raw transaction logs in Python and ran RFM / cohort analysis to surface high-LTV customer segments.]` **Impact:** `[Add real outcome or insight]` | `Python` `Pandas` `SQL` | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FYOUR_GITHUB_USERNAME%2FPROJECT_2) · [Notebook](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FYOUR_GITHUB_USERNAME%2FPROJECT_2) | 
-| **\[Project 3 Title — e.g., Operations & Supply Chain Tracker\]** | `[What reporting workflow did you automate? e.g., Built an interactive Tableau / Excel KPI workbook replacing manual weekly reporting.]` **Impact:** `[Add real outcome or insight]` | `Tableau` `Excel` `SQL` | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FYOUR_GITHUB_USERNAME%2FPROJECT_3) · [Live View](https://www.google.com/search?q=https%3A%2F%2FYOUR_DASHBOARD_LINK_3) | 
+<table>
+  <tr>
+    <td>
+      <b>01 · [Project 1 Title — e.g., Revenue &amp; Churn Executive Dashboard]</b><br /><br />
+      <b>▸ Problem:</b> [What business question or bottleneck did you investigate?]<br />
+      <b>▸ Approach:</b> [How did you model the data, write SQL/Python, or build DAX KPIs?]<br />
+      <b>▸ Impact:</b> [Add real quantifiable outcome, decision enabled, or key insight]<br /><br />
+      <kbd>Power BI</kbd> &nbsp; <kbd>SQL</kbd> &nbsp; <kbd>DAX</kbd><br /><br />
+      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_1">
+        <img src="https://img.shields.io/badge/VIEW_REPO-0D1219?style=flat-square&logo=github&logoColor=2DD4BF" alt="View Repo" />
+      </a>
+      <a href="https://YOUR_DASHBOARD_LINK_1">
+        <img src="https://img.shields.io/badge/LIVE_DASHBOARD-0D1219?style=flat-square&logo=googlechrome&logoColor=60A5FA" alt="Live Dashboard" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>02 · [Project 2 Title — e.g., Customer Segmentation &amp; Cohort Analysis]</b><br /><br />
+      <b>▸ Problem:</b> [What retention, revenue, or customer behavior gap did you analyze?]<br />
+      <b>▸ Approach:</b> [How did you clean raw logs in Python/SQL and run RFM or cohort analysis?]<br />
+      <b>▸ Impact:</b> [Add real quantifiable outcome, segment insight, or recommendation]<br /><br />
+      <kbd>Python</kbd> &nbsp; <kbd>Pandas</kbd> &nbsp; <kbd>SQL</kbd><br /><br />
+      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_2">
+        <img src="https://img.shields.io/badge/VIEW_REPO-0D1219?style=flat-square&logo=github&logoColor=2DD4BF" alt="View Repo" />
+      </a>
+      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_2">
+        <img src="https://img.shields.io/badge/VIEW_NOTEBOOK-0D1219?style=flat-square&logo=jupyter&logoColor=60A5FA" alt="View Notebook" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>03 · [Project 3 Title — e.g., Operations &amp; Supply Chain Tracker]</b><br /><br />
+      <b>▸ Problem:</b> [What manual reporting bottleneck or operational KPI gap did you solve?]<br />
+      <b>▸ Approach:</b> [How did you automate the workflow in Tableau, Excel, and SQL?]<br />
+      <b>▸ Impact:</b> [Add real quantifiable outcome, time saved, or operational improvement]<br /><br />
+      <kbd>Tableau</kbd> &nbsp; <kbd>Excel</kbd> &nbsp; <kbd>SQL</kbd><br /><br />
+      <a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_3">
+        <img src="https://img.shields.io/badge/VIEW_REPO-0D1219?style=flat-square&logo=github&logoColor=2DD4BF" alt="View Repo" />
+      </a>
+      <a href="https://YOUR_DASHBOARD_LINK_3">
+        <img src="https://img.shields.io/badge/LIVE_VIEW-0D1219?style=flat-square&logo=googlechrome&logoColor=60A5FA" alt="Live View" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br />
 
