@@ -43,7 +43,6 @@
 ## ▸ 𝙰𝙱𝙾𝚄𝚃 𝙼𝙴
 
 Hi! I'm **Rohit Mule**, a B.Tech CSE graduate and Data Analyst passionate about turning raw datasets into decision-ready business insights.
-Analytical **B.Tech (Computer Science & Engineering)** graduate (2025) specializing in turning raw, multi-thousand-row datasets into clear, decision-ready business insights.
 
 My toolkit includes **SQL, Python (Pandas, NumPy, Seaborn), Power BI (DAX), Tableau, and Advanced Excel**.
 
