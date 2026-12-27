@@ -24,24 +24,33 @@
 
 <br />
 
-## About Me
+## `◈` About Me
 
-> **Turning messy operational data into executive-ready dashboards, clean SQL models, and measurable business decisions.**
+<img src="https://img.shields.io/badge/%E2%97%8F-OPEN_TO_WORK-0D1219?style=flat-square&labelColor=2DD4BF" alt="Open to Work" /> <img src="https://img.shields.io/badge/%E2%97%88-DATA_%26_BI_ANALYST-0D1219?style=flat-square&labelColor=60A5FA" alt="Data & BI Analyst" /> <img src="https://img.shields.io/badge/%E2%9C%A6-SQL_%C2%B7_PYTHON_%C2%B7_POWER_BI_%C2%B7_TABLEAU_%C2%B7_EXCEL-0D1219?style=flat-square&labelColor=1E293B" alt="Core Stack" />
 
-I'm a **Data & BI Analyst** who bridges raw datasets and stakeholder action with **SQL**, **Python**, **Power BI**, **Tableau**, and **Excel** — focused on reliable data modeling, sharp KPI design, and automated reporting built for fast decisions.
+> `✦` **Turning messy operational data into executive-ready dashboards, clean SQL models, and measurable business decisions.**  
+> Bridging raw datasets and stakeholder action through reliable modeling, sharp KPI design, and automated reporting.
 
-```sql
-SELECT
-    'Rohit Mule'                                                   AS analyst,
-    'Data Analyst · BI Analyst · Product / Reporting Analyst'      AS target_roles,
-    'SQL · Python · Power BI · Tableau · Excel'                    AS core_stack,
-    'EDA · KPI Design · Data Modeling · Dashboards · Automation'   AS core_strengths,
-    'Open to Work — [Full-Time / Internship / Remote or Location]' AS status,
-    '[Your current analytics project or certification]'            AS currently_building
-FROM portfolio.impact
-WHERE raw_data IS NOT NULL
-  AND business_value = 'Measurable';
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>◈ Core Capabilities</b><br /><br />
+      <code>▸</code> <b>Data Modeling &amp; SQL</b> — Clean schemas &amp; query layers<br />
+      <code>▸</code> <b>BI Dashboards</b> — Executive Power BI &amp; Tableau views<br />
+      <code>▸</code> <b>Analytics &amp; EDA</b> — Python-driven trends &amp; insights<br />
+      <code>▸</code> <b>Automation</b> — Repeatable Excel &amp; BI reporting
+    </td>
+    <td width="50%" valign="top">
+      <b>⟡ Profile Snapshot</b><br /><br />
+      <code>◉</code> <b>Target Roles</b><br />
+      &nbsp;&nbsp;&nbsp;&nbsp;Data Analyst · BI Analyst · Product / Reporting Analyst<br /><br />
+      <code>◉</code> <b>Availability</b><br />
+      &nbsp;&nbsp;&nbsp;&nbsp;[Full-Time / Internship / Remote or Preferred Location]<br /><br />
+      <code>◉</code> <b>Currently Building</b><br />
+      &nbsp;&nbsp;&nbsp;&nbsp;[Your current analytics project or certification]
+    </td>
+  </tr>
+</table>
 
 ## Technical Toolkit
 
