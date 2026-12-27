@@ -202,30 +202,22 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 
 ## ◈ GitHub Telemetry
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <sub><b>◈ OVERALL METRICS</b></sub><br /><br />
-      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=Rohit02-prog&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B0F15&title_color=2DD4BF&icon_color=60A5FA&text_color=94A3B8&hide_border=true" alt="Rohit Mule GitHub Stats" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <sub><b>⟡ TOP LANGUAGES</b></sub><br /><br />
-      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rohit02-prog&layout=compact&langs_count=6&bg_color=0B0F15&title_color=2DD4BF&text_color=94A3B8&hide_border=true" alt="Top Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="middle">
-      <sub><b>✦ CONSISTENCY &amp; STREAK</b></sub><br /><br />
-      <img src="https://streak-stats.demolab.com?user=Rohit02-prog&background=0B0F15&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="middle">
-      <sub><b>▸ LIVE CONTRIBUTION STREAM</b></sub><br /><br />
-      <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rohit02-prog&custom_title=Contribution%20Telemetry&bg_color=0B0F15&color=94A3B8&line=2DD4BF&point=60A5FA&area=true&area_color=2DD4BF&hide_border=true" alt="Contribution Activity Graph" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Rohit02-prog&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B0F15&title_color=2DD4BF&icon_color=60A5FA&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Rohit Mule GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rohit02-prog&layout=compact&bg_color=0B0F15&title_color=2DD4BF&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Rohit02-prog&background=0B0F15&border=1E293B&border_radius=10&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rohit02-prog&bg_color=0B0F15&color=94A3B8&line=2DD4BF&point=60A5FA&area=true&area_color=2DD4BF&hide_border=false&border_color=1E293B&radius=10" alt="Contribution Activity Graph" />
+</div>
 
 <br />
 
