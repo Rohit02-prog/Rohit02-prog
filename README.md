@@ -179,31 +179,14 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 
 <br />
 
-## ◈ Education & Certifications
+## Certifications & Education
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/%E2%97%88-EDUCATION-0D1219?style=flat-square&labelColor=2DD4BF" alt="Education" />
-      <br /><br />
-      <b>B.Tech in Computer Science &amp; Engineering (CSE)</b><br />
-      <sub>M.S. Bidve Engineering College · Latur, Maharashtra</sub><br />
-      <sub><b>2021 – 2025</b></sub><br /><br />
-      <b>Data Science Specialization</b> <sub>(In Progress)</sub><br />
-      <sub>Focused on Statistics, Applied Python &amp; ML Foundations</sub><br /><br />
-      <kbd>DBMS</kbd> &nbsp; <kbd>SQL</kbd> &nbsp; <kbd>Python</kbd> &nbsp; <kbd>Statistics</kbd>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/%E2%9C%A6-CERTIFICATIONS-0D1219?style=flat-square&labelColor=60A5FA" alt="Certifications" />
-      <br /><br />
-      <b>▸ [Certification 1 — e.g., Google Data Analytics / PL-300]</b><br />
-      <sub>[Issuer] · [Year] · <a href="https://YOUR_CERT_LINK_1">Verify Credential</a></sub><br /><br />
-      <b>▸ [Certification 2 — e.g., HackerRank SQL / Power BI]</b><br />
-      <sub>[Issuer] · [Year] · <a href="https://YOUR_CERT_LINK_2">Verify Credential</a></sub><br /><br />
-      <sub><i>Tip: Remove any unused slot until earned—never list unverified certificates.</i></sub>
-    </td>
-  </tr>
-</table>
+| Credential | Issuer / Institution | Year |
+| :--- | :--- | :--- |
+| **B.Tech in Computer Science & Engineering (CSE)** | M.S. Bidve Engineering College, Latur | 2021 – 2025 |
+| **Data Science Specialization** | `[Institute / Platform Name]` | In Progress |
+| **[Certification 1 — e.g., Google Data Analytics / PL-300]** | `[Issuing Organization]` | `[Year]` |
+| **[Certification 2 — e.g., HackerRank SQL / Power BI]** | `[Issuing Organization]` | `[Year]` |
 
 <br />
 
