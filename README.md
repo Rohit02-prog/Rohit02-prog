@@ -26,16 +26,22 @@
 
 ## About Me
 
-Data & BI Analyst focused on turning messy operational datasets into executive-ready dashboards, clean SQL models, and measurable business decisions. I bridge raw data and stakeholder action using **SQL**, **Python**, **Power BI**, **Tableau**, and **Excel**.
+> **Turning messy operational data into executive-ready dashboards, clean SQL models, and measurable business decisions.**
 
-| Focus | Details | 
-| ----- | ----- | 
-| **Target Roles** | Data Analyst · Business Intelligence (BI) Analyst · Product / Reporting Analyst | 
-| **Core Strengths** | Exploratory Data Analysis (EDA), KPI Design, Data Modeling, Interactive Dashboards, Automated Reporting | 
-| **Current Status** | Open to Work — `[Full-Time / Internship / Remote or Preferred Location]` | 
-| **Currently Building** | `[Brief 1-line description of your current analytics project or certification]` | 
+I'm a **Data & BI Analyst** who bridges raw datasets and stakeholder action with **SQL**, **Python**, **Power BI**, **Tableau**, and **Excel** — focused on reliable data modeling, sharp KPI design, and automated reporting built for fast decisions.
 
-<br />
+```sql
+SELECT
+    'Rohit Mule'                                                   AS analyst,
+    'Data Analyst · BI Analyst · Product / Reporting Analyst'      AS target_roles,
+    'SQL · Python · Power BI · Tableau · Excel'                    AS core_stack,
+    'EDA · KPI Design · Data Modeling · Dashboards · Automation'   AS core_strengths,
+    'Open to Work — [Full-Time / Internship / Remote or Location]' AS status,
+    '[Your current analytics project or certification]'            AS currently_building
+FROM portfolio.impact
+WHERE raw_data IS NOT NULL
+  AND business_value = 'Measurable';
+```
 
 ## Technical Toolkit
 
