@@ -205,20 +205,20 @@ I'm **Rohit Mule**, a **Data & BI Analyst** focused on bridging raw datasets and
 > Replace `YOUR_GITHUB_USERNAME` in the URLs below with your actual GitHub username so live stats render automatically in the exact obsidian, teal, and cobalt theme of your banner.
 
 <div align="center">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0B0F15&title_color=2DD4BF&icon_color=60A5FA&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Rohit Mule GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0B0F15&title_color=2DD4BF&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Top Languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Rohit02-prog&show_icons=true&bg_color=0B0F15&title_color=2DD4BF&icon_color=60A5FA&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Rohit Mule GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit02-prog&layout=compact&bg_color=0B0F15&title_color=2DD4BF&text_color=94A3B8&border_color=1E293B&border_radius=10" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&background=0B0F15&border=1E293B&border_radius=10&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Rohit02-prog&background=0B0F15&border=1E293B&border_radius=10&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0B0F15&color=94A3B8&line=2DD4BF&point=60A5FA&area=true&area_color=2DD4BF&hide_border=false&border_color=1E293B&radius=10" alt="Contribution Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohit02-prog&bg_color=0B0F15&color=94A3B8&line=2DD4BF&point=60A5FA&area=true&area_color=2DD4BF&hide_border=false&border_color=1E293B&radius=10" alt="Contribution Activity Graph" />
 </div>
 
 <br />
